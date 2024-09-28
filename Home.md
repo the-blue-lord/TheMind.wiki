@@ -12,7 +12,7 @@ Welcome to the TheMind wiki, this is the official software wiki written by the T
 
 
 # Download and installation
-There are **two ways** of downloading and installing the software, the first one is adaptable to every user and needs to have g++ installed on the PC**, the **second one** is instead specific for Windows users.
+There are **two ways** of downloading and installing the software, the first one is adaptable to every user and **needs to have g++ installed on the PC**, the **second one** is instead specific for Windows users.
 
 ### Common start
 Go to the [releases section](https://github.com/the-blue-lord/TheMind/releases) of this reposiotry and download the latest release available by:
