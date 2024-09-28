@@ -11,6 +11,8 @@ Welcome to the TheMind wiki, this is the official software wiki written by the T
 
 
 
+
+
 # Download and installation
 There are **two ways** of downloading and installing the software, the first one is adaptable to every user and **needs to have g++ installed on the PC**, the **second one** is instead specific for Windows users.
 
@@ -28,10 +30,10 @@ To choose the right asset you need to search for an asset called `Source Code` a
 In order to install the software you need to do the following steps:
 1. Extract the zip folder in the folder where you want to put the game folder (e.g. move `TheMind-1.0.0.zip` in your `Documents/` folder and extract there your zip file in order to find the game source code at `Documents/TheMind-1.0.0/client/client.cpp`)
 2. Compile the code based on your OS:
-  - If you have **Linux**
+    - If you have **Linux**
         1. Open the terminal
         2. Change directory to the one wich has the `themind-sfml.hpp` file
-        3. Run `./compile-script.sh client/client.cpp client/client.out SFML-2.6.1_LX/lib SFML-2.6.1_LX/include`
+        3. Run `./linux_compilation.sh client/client.cpp client/client.out SFML-2.6.1_LX/lib SFML-2.6.1_LX/include`\
     - If you have **Windows**
         1. Install g++ compiler
         2. On the file explorer go to the folder with the file `themind-sfml.hpp`
@@ -40,14 +42,14 @@ In order to install the software you need to do the following steps:
         5. Run `cd {{THE-PATH-YOU-COPIED-WITHOUT-ANY-CURLY-BRACES}}` (e.g. `cd Documents\TheMind-1.0.0\`)
         6. Run `g++ client\client.cpp -o client\client.exe -I SFML-2.6.1_WIN\include -L SFML-2.6.1_WIN\lib -lsfml-system -lsfml-network`
         7. Open the `client` folder
-        8. Go to the 3<sup>rd</sup> point of the "[Second way]()" section of this wiki
+        8. Go to the 3<sup>rd</sup> point of the "[Second way](https://github.com/the-blue-lord/TheMind/wiki#second-way-only-windows)" section of this wiki
 
 >[!NOTE]
 >***LINUX:*** Note that no `-` arguments are request compiling because it is a bash script wich then calls the compiler\
 >***LINUX:*** To comile for the server side just replace `client` with `server`
 
 >[!TIP]
->***WINDOWS:*** Replace `client\client.cpp` and `client\client.exe` with respectively `server\server.cpp` and `server\server.exe` to install the server side application
+>***WINDOWS:*** Replace `client\client.cpp` and `client\client.exe` with respectively `server\server.cpp` and `server\server.exe` to install the server side application\
 >***LINUX:*** To run the program change directory (`cd`) to `client/` or `server/` depending on what you want to execute and run `./client.out` or `./server.out` always based on what you want to execute
 
 >[!WARNING]
@@ -63,4 +65,4 @@ Once you downloaded the right release zip folder do the following steps to compl
 4. Rename the ***shortcut*** with the name you want for the game (e.g. from `client.exe - shortcut` to `TheMind`)
 5. Move the shortcut to `%ProgramData%\Microsoft\Windows\Start Menu\Programs` in order to install it for every user (you will need administrator privileges) or to `%AppData%\Microsoft\Windows\Start Menu\Programs` just for the user you are logged in as (no administrator privileges needed)
 
-The Installation is complete you should find it when you search for the app on the start menu.
+The installation is complete you should find it when you search for the app on the start menu.
