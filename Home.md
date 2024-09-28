@@ -24,9 +24,20 @@ First of all you need to downlaod the code in the repository, you can do it by:
 Choose the prefferred folder for download (wich doesn't need to be the installation folder). You can now follow the steps given under the correct header based on your OS (Only [Linux](https://github.com/the-blue-lord/TheMind/wiki#on-linux) or [Windows](https://github.com/the-blue-lord/TheMind/wiki#on-windows) so far)
 
 ### Second way (Win10 & Win11)
-Go to the [releases section](https://github.com/the-blue-lord/TheMind/releases) of this reposiotry and download the latest release available.
+Go to the [releases section](https://github.com/the-blue-lord/TheMind/releases) of this reposiotry and download the latest release available by:
+1. **Scrolling down to the bottom of the relaese you want to dwnload**
+2. **Uncollapsing the `Assets` menu**
+3. **Choosing the asset you want to download and downloading**
+To choose the right asset first of all you do not want to downlaod the zip folder with the source code, you are searching instead for a file wich name starts by `themind-server` or `themind-client` based on weather you want to run the server or play the game on your PC as the client. Proceeding further on the filename there will be the version you are downloading, and after that the platform wich the binariy in the zip folder is compiled for (just `windows` so far) wich must be compatible with your computer.
 >[!TIP]
 >If you choose the latest version you may download an alfa or beta version, so check if the version is labeled as Pre-release. If it is it may have minor bugs and problems, therefore it is not recommended to downlaod that one unless you would like to contribuite to the project and report the bugs in the [issues section](https://github.com/the-blue-lord/TheMind/issues) of the repository. **Summarizing, if you would just like to play the game, download the latest non-pre-release version**.
+
+Once you downloaded the right release zip folder do the following steps to complete the installation:
+1. Extract the zip folder in the folder where you want to put the game folder (e.g. move `themind-client_v1.0.0_windows_x86-64.zip` in your `Documents/` folder and extract there your zip file in order to find the game file at `Documents/themind-client_v1.0.0_windows_x86-64/client.exe`)
+2. Open the `themind-client_v1.0.0_windows_x86-64/` you just extracted
+3. Right click on `client.exe` and select `Create shortcut`
+4. Rename the ***shortcut*** with the name you want for the game (e.g. from `client.exe - shortcut` to `TheMind`)
+5. Move the shortcut to `%ProgramData%\Microsoft\Windows\Start Menu\Programs` in order to install it for every user (you will need administrator privileges) or to `%AppData%\Microsoft\Windows\Start Menu\Programs` just for the user you are logged in as (no administrator privileges needed)
 
 ## On Linux
 
