@@ -18,12 +18,12 @@ There are **two ways** of downloading and installing the software, the first one
 
 ### Common start
 Go to the [releases section](https://github.com/the-blue-lord/TheMind/releases) of this reposiotry and download the latest release available by:
-1. **Scrolling down to the bottom of the relaese you want to dwnload**
+1. **Scrolling down to the bottom of the relaese you want to download**
 2. **Uncollapsing the `Assets` menu**
 3. **Choosing the asset you want to download and downloading**
 
 >[!TIP]
->If you choose the latest version you may download an alfa or beta version, so check if the version is labeled as Pre-release. If it is it may have minor bugs and problems, therefore it is not recommended to downlaod that one unless you would like to contribuite to the project and report the bugs in the [issues section](https://github.com/the-blue-lord/TheMind/issues) of the repository. **Summarizing, if you would just like to play the game, download the latest non-pre-release version**.
+>If you choose the latest version you may download an alfa or beta version, so check if the version is labeled as Pre-release. If it is it may have minor bugs and problems, therefore it is not recommended to downlaod that one unless you would like to contribuite to the project and report the bugs in the [issues section](https://github.com/the-blue-lord/TheMind/issues) of the repository. **Summarizing, if you would just like to play the game, download the latest non-pre-release version if existent, otherwise download the latest one**.
 
 ### First way (OS independent)
 To choose the right asset you need to search for an asset called `Source Code` and select the one with the proper extension for your OS `.zip` for Windows and `.tar.gz` for Linux\
